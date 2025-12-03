@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import useJamat from "../../api/usejamat";
+import useJamat from "../../api/useJamat";
 
 export default function SelectJamat({ onChange }) {
   const { data: classes, loading, refresh } = useJamat(); // classes = data from API
